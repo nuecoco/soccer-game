@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Derby at Dusk — a 5-a-side soccer game</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<main class="game-shell">
+  <header class="game-header">
+    <h1>Derby at Dusk</h1>
+    <p class="tagline">Blue vs Red, five a side under the floodlights. Three minutes, one derby.</p>
+  </header>
+
+  <div class="canvas-wrap">
+    <canvas id="game-canvas" width="960" height="600"></canvas>
+    <button id="restart-button" type="button" style="display: none;">Play again</button>
+  </div>
+
+  <section class="help" aria-label="How to play">
+    <p><strong>Move</strong> WASD or arrow keys &nbsp;·&nbsp; <strong>Sprint</strong> Shift (watch stamina) &nbsp;·&nbsp; <strong>Click</strong> to pass toward a teammate — click near the goal to shoot &nbsp;·&nbsp; <strong>Tab</strong> switch player &nbsp;·&nbsp; <strong>P</strong> pause &nbsp;·&nbsp; <strong>R</strong> restart</p>
+    <p>You are Blue, attacking the right-hand goal. Your captain wears the gold ring. First to the final whistle wins the derby.</p>
+  </section>
+</main>
+
+<script src="js/pitch.js"></script>
+<script src="js/controls.js"></script>
+<script src="js/ball.js"></script>
+<script src="js/ai.js"></script>
+<script src="js/match.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
